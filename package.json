@@ -1,0 +1,29 @@
+{
+  "name": "react-flink-analytics-dashboard",
+  "version": "1.0.0",
+  "description": "Real-time analytics dashboard using React and Apache Flink",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "build": "cd frontend && npm run build",
+    "flink:start": "docker-compose up flink-jobmanager flink-taskmanager",
+    "flink:submit": "cd flink-jobs && ./submit-job.sh",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "react",
+    "apache-flink",
+    "real-time",
+    "analytics",
+    "dashboard",
+    "streaming"
+  ],
+  "author": "Bora Cinbat",
+  "license": "MIT"
+}
