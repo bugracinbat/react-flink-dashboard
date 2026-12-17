@@ -2,6 +2,10 @@
 
 A modern real-time analytics dashboard built with **React** and **Apache Flink**, featuring live data visualization, stream processing, and interactive metrics.
 
+## Current scope
+
+This is a local streaming architecture prototype. The Node backend includes a data simulator for demonstration; charts receiving simulated events do not establish that every metric has passed through Flink. The Compose configuration defines Flink, Kafka, Redis, PostgreSQL and a data generator. End-to-end stream integration and repeatable automated tests remain validation tasks. Local Compose credentials and exposed ports are for development only; do not reuse this configuration for a public deployment.
+
 ## 🏗️ Architecture
 
 ```
